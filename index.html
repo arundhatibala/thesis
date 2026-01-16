@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Are all languages the same?</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- INTRO SCREEN -->
+  <section class="section intro">
+    <img src="/assets/eth_logo.svg.png" alt="eth logo">
+    <h1>Are all languages the same?</h1>
+    <p class="subtitle">
+      What large language models learn - and who they leave behind.
+    </p>
+  </section>
+
+  <!-- CONTENT REVEALED ON SCROLL -->
+  <main>
+    <section class="section content">
+      </div>
+      <h2>Looking inside the model</h2>
+      <p>
+        Language models do not think in a vacuum.
+        They learn from data, and that data has a dominant language.
+      </p>
+      <p>
+        This means that performance gaps are not linguistic failures,
+        but structural inequalities embedded in training data.
+      </p>
+      <div class="spacer"></div>
+    </section>
+  </main>
+
+  <script>
+    const intro = document.querySelector(".intro");
+
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 80
+      ) {
+        intro.classList.add("hidden");
+      } else {
+        intro.classList.remove("hidden");
+      }
+    });
+
+  </script>
+
+</body>
+
+</html>
